@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  color: #222;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 12px;
+}
+
+/* Header */
+.header {
+  background: #007b7f; /* Medical teal blue */
+  color: white;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-radius: 0 0 18px 18px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  background: white;
+  padding: 4px;
+  object-fit: contain;
+}
+
+.brand h1 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.brand p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Sections */
+section {
+  background: white;
+  margin: 16px 0;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+section h2 {
+  color: #007b7f; /* match header color */
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+section p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+/* Services */
+.services {
+  list-style: none;
+}
+
+.services li {
+  padding: 10px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Links */
+a {
+  color: #007b7f;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Location */
+.location {
+  font-size: 14.5px;
+  margin-top: 6px;
+}
+
+/* Contact Buttons */
+.contact-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.contact-buttons a {
+  flex: 1;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+/* WhatsApp Button */
+.contact-buttons a:first-child button {
+  background: #25d366;
+  color: white;
+}
+
+/* Location Button */
+.contact-buttons a:last-child button {
+  background: #007b7f;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.gallery a {
+  display: block;
+}
+
+.gallery img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.04);
+}
+
+/* Owner Section */
+.owner {
+  text-align: center;
+}
+
+.owner-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.owner-photo {
+  width: 110px;              
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #007b7f;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.owner-photo:hover {
+  transform: scale(1.15);
+  box-shadow: 0 10px 25px rgba(0, 123, 127, 0.4);
+}
+
+.owner-title {
+  font-size: 13px;
+  color: #555;
+}
+
+.owner-bio {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444;
+  margin-top: 10px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .brand h1 {
+    font-size: 16px;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+  }
+
+  .owner-card {
+    flex-direction: column;
+  }
+
+  .gallery img {
+    height: 120px;
+  }
+}
